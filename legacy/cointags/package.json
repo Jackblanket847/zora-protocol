@@ -29,8 +29,8 @@
     "update-contract-version": "pnpm exec update-contract-version"
   },
   "devDependencies": {
-    "@openzeppelin/contracts": "5.0.2",
-    "@openzeppelin/contracts-upgradeable": "5.0.2",
+    "@openzeppelin/contracts": "4.9.6",
+    "@openzeppelin/contracts-upgradeable": "5.4.0",
     "@types/node": "^20.1.2",
     "handlebars": "^4.7.8",
     "@wagmi/cli": "^1.0.1",
@@ -44,7 +44,7 @@
     "prettier-plugin-solidity": "^1.4.1",
     "solady": "0.0.132",
     "solmate": "6.1.0",
-    "tsup": "^7.2.0",
+    "tsup": "^8.5.1",
     "tsx": "^3.13.0",
     "typescript": "^5.2.2",
     "viem": "^2.21.18"

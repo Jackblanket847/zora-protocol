@@ -24,9 +24,9 @@
   "devDependencies": {
     "@zoralabs/tsconfig": "workspace:^",
     "typescript": "^5.2.2",
-    "tsup": "^7.2.0",
+    "tsup": "^8.5.1",
     "tsx": "^3.13.0",
-    "glob": "^10.2.2",
+    "glob": "^10.5.0",
     "es-main": "^1.2.0",
     "@wagmi/cli": "^1.0.1",
     "@types/node": "^20.1.2",
