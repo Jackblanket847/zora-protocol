@@ -33,7 +33,7 @@
     "forge-std": "https://github.com/foundry-rs/forge-std#705263c95892a906d7af65f0f73ce8a4a0c80b80",
     "glob": "^10.2.2",
     "graphql-request": "^6.1.0",
-    "handlebars": "^4.7.8",
+    "handlebars": "^4.7.9",
     "semver": "^7.5.8",
     "solmate": "6.1.0",
     "toml": "^3.0.0",
