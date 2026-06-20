@@ -26,7 +26,7 @@
     "prettier": "^3.0.3",
     "prettier-plugin-solidity": "^1.4.1",
     "tsx": "^4.19.0",
-    "turbo": "^2.5.3"
+    "turbo": "^2.9.14"
   },
   "name": "zora-protocol",
   "lint-staged": {
